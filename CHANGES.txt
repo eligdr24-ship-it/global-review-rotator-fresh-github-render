@@ -1,0 +1,3 @@
+Changed only server-side storage behavior and README notes.
+Design files in public/ were copied from your latest uploaded files unchanged.
+Render disk path supported through DATA_DIR=/opt/render/project/src/data.
